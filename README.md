@@ -1,4 +1,4 @@
-# Rapport de Lab 11 : Détection et Contournement de Root sur Android avec Frida
+# LAB 11 : Bypass de la Détection de Root Android avec Frida (Hooks Java & Natif)
 
 Ce document présente les travaux réalisés dans le cadre du Lab 11, portant sur l'analyse des mécanismes de détection de root dans les applications Android et leur neutralisation à l'aide de l'outil d'instrumentation dynamique **Frida**.
 
@@ -110,7 +110,7 @@ En saisissant le secret extrait dans l'application, nous obtenons le message de 
 
 ---
 
-## ✅ Livrables (Exercices pratiques)
+## ✅ Ce lab:
 
 1.  **Installation & Preuve :** Frida v16+ opérationnel sur PC et Android.
 2.  **Visibilité :** `frida-ps -Uai` liste correctement les applications.
@@ -118,6 +118,5 @@ En saisissant le secret extrait dans l'application, nous obtenons le message de 
 4.  **Bypass Natif (Trace) :** Utilisation de `frida-trace` pour identifier les appels système.
 
 ---
-**Auteur :** Niama Naftaoui
-**Date :** 02 Mai 2026
-**Lab :** Sécurité Android - Lab 11
+**Auteure :** Niama Naftaoui
+
